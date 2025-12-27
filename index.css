@@ -1,0 +1,106 @@
+.a{
+            display: block;
+            margin-top: 100px;
+            margin-bottom: 5px;
+        }
+        .aa{
+            margin: auto;
+            padding: 0;
+            margin-bottom: 10px;
+        }
+        .lap{    position: relative;
+                 background: url(./laptop-realistic_78370-511.jpg) no-repeat center;
+                 width: 1200px;
+                 height: 800px;
+                 border-radius: 20px;
+                 margin: auto;
+                 background-size: cover;
+        }
+        .profile-image{
+            width: 400px;
+            height: 550px;
+            border-radius: 10px;
+            margin-top: 150px;
+            margin-left:625px ;
+            margin-right: 0px;
+        }
+        .lap ul{
+        display: flex;
+        list-style-type: none;
+        margin: 10px;
+        border-radius: 10px;
+        padding: 0;
+        overflow: hidden;
+        background-color: #333333;
+        }
+        .lap ul a{
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 8px 70px;
+            text-decoration: none;
+            display: block;
+        }
+        .lap ul li a:hover {
+      background-color: #111111;
+      border-radius: 15px;
+       }
+       .image-text {
+        position: absolute; 
+        top: 8%; 
+        left: 50%; 
+        transform: translate(-50%);
+        color: white; 
+        font-size: 24px;
+        font-weight: bold;
+        display:flex;
+         list-style: none;
+    padding: 0;
+    margin: 0;
+    float: none;
+      }   
+      .text{
+        position: absolute; 
+        top: 35%; 
+        left: 33%; 
+        transform: translate(-50%, -50%);
+        color: rgb(0, 0, 0); 
+        font-size: 28px;
+        width: 550px;
+        height: 130px;
+        margin: auto;
+      }
+      .ex-j{
+        position: relative;
+        display: flex;
+        padding: 0;
+        margin-left: 350px;
+        font-weight: bold;
+        font-size: 50px;
+        margin-bottom: 5px;
+        margin-top: 20px;
+      }
+      .jrny{
+        position: relative;
+        display: flex;
+        margin-left: 370px;
+        margin-right: 370px;
+        padding: 5px;
+        font-size: 20px;
+        margin-bottom: 0px;
+      }
+      .contact{
+        margin-left: 350px;
+        margin-right: 370px;
+      }
+      .contact span{
+        font-weight: bold;
+      }
+
+       .page-1{
+        width: 400px;
+        height: 800px;
+        background-color: #E30B5D;
+        margin-bottom: 10px;
+        border-radius: 15px;
+    }
